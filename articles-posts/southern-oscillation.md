@@ -3,6 +3,7 @@ title: "Are We Facing a Strong El Niño? The Southern Oscillation Conundrum"
 description: "El Niño and La Niña are notoriously unpredictable, almost chaotic. But a new report nevertheless predicts a strong El Niño starting this northern summer. What do I see?"
 image: /assets/social-card-think.png
 ---
+
 # Are We Facing a Strong El Niño? The Southern Oscillation Conundrum
 
 *Updated September 3, 2026 with data till end of July.*  
@@ -21,9 +22,9 @@ Today's report by [The World Meteorological Organization (UN)](https://wmo.int/r
 
 I track the Southern Oscillation systematically because some of our clients have an intense interest in how it evolves. The graph below shows the trend since 2000. There is a sharp increase in water temperature since February 2026 from −0.21 to +1.80. The pattern is so far similar to what we saw in 2023.
 
-<p align="center">
-<img  src="assets/images/enso/s.canback-tellusant-enso-recent-history" width="500" alt="S.Canback, Tellusant: Southern oscillation">
-</p>
+<!-- <p align="center">
+<img  src="assets/images/enso/s.canback-tellusant-enso-recent-history.svg" width="500" alt="S.Canback, Tellusant: Southern oscillation">
+</p> -->
 
 <p align="center">
 <img  src="assets/images/s.canback-tellusant-southern-oscillation.svg" width="500" alt="S.Canback, Tellusant: Southern oscillation">
