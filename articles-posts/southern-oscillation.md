@@ -23,7 +23,7 @@ Today's report by [The World Meteorological Organization (UN)](https://wmo.int/r
 I track the Southern Oscillation systematically because some of our clients have an intense interest in how it evolves. The graph below shows the trend since 2000. There is a sharp increase in water temperature since February 2026 from −0.21 to +1.80. The pattern is so far similar to what we saw in 2023.
 
 <p align="center">
-<img  src="assets/images/enso/s.canback-tellusant-enso-recent-history.svg" width="500" alt="S.Canback, Tellusant: Southern oscillation">
+<img  src="assets/images/enso/s.canback-tellusant-enso-recent-history.svg" width="700" alt="S.Canback, Tellusant: Southern oscillation">
 </p>
 
 <p align="center">
