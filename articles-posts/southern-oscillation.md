@@ -3,6 +3,7 @@ title: "Are We Facing a Strong El Niño? The Southern Oscillation Conundrum"
 description: "El Niño and La Niña are notoriously unpredictable, almost chaotic. But a new report nevertheless predicts a strong El Niño starting this northern summer. What do I see?"
 image: /assets/social-card-think.png
 ---
+
 # Are We Facing a Strong El Niño? The Southern Oscillation Conundrum
 
 *Updated September 3, 2026 with data till end of July.*  
