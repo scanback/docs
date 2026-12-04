@@ -24,10 +24,6 @@ I track the Southern Oscillation systematically because some of our clients have
 <img  src="assets/images/enso/s.canback-tellusant-enso-recent-history.svg" width="700" alt="S.Canback, Tellusant: Southern oscillation">
 </p>
 
-<p align="center">
-<img  src="assets/images/s.canback-tellusant-southern-oscillation.svg" width="500" alt="S.Canback, Tellusant: Southern oscillation">
-</p>
-
 [`See the full Southern Oscillation graph 1950– here.`](southern-oscillation-long-graph.md)  
 [`Find the underlying data for the "Oceanic Niño Index" here.`](https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt)  
 
