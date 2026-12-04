@@ -33,10 +33,10 @@ I track the Southern Oscillation systematically because some of our clients have
 
 Once there are measurable signs of an El Niño (not only modelled signs) it is possible to predict commodity prices.
 
-> Formally, with ENSO being El Nino Southern Oscillation, *E* being evidence of the event, and *δ*
+> Formally, with NINO being El Niño part of the Southern Oscillation, *E* being evidence of the event, and *δ*
 the historical price shock for the event:
 >
-> $$\Delta P_{t+h} = \mathbb{P}(\text{ENSO} \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{ENSO} \mid E_t)^c \cdot \delta_{\text{weak}}$$
+> $$\Delta P_{t+h} = \mathbb{P}(\text{NINO} \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{NINO} \mid E_t)^c \cdot \delta_{\text{weak}}$$
 
 This is surely known to commodities futures traders like John W. Henry & Company, just as I know it.
 
@@ -46,11 +46,11 @@ Having the price insight tradeable for a gain in a futures contract is a differe
 
 > Formally, with *S* being the secret, this takes the form: 
 >
-> $$\Delta P_{t+h} = \mathbb{P}(\text{ENSO} \cap S \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{ENSO} \cap S \mid E_t)^c \cdot \delta_{\text{weak}}$$  
+> $$\Delta P_{t+h} = \mathbb{P}(\text{INO} \cap S \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{NINO} \cap S \mid E_t)^c \cdot \delta_{\text{weak}}$$  
 >
-> or, if *S* is contingent on the ENSO event:</p>
+> or, if *S* is contingent on the NINO event:</p>
 > 
-> $$\Delta P_{t+h} = \underbrace{\left[ \mathbb{P}(S \mid \text{ENSO}) \cdot \mathbb{P}(\text{ENSO} \mid E_t) \right]}_{\text{Joint contingency}} \cdot \delta_{\text{strong}} + \left[ \mathbb{P}(S \cap \text{ENSO} \mid E_t) \right]^c \cdot \delta_{\text{weak}}$$  
+> $$\Delta P_{t+h} = \underbrace{\left[ \mathbb{P}(S \mid \text{NINO}) \cdot \mathbb{P}(\text{ENSO} \mid E_t) \right]}_{\text{Joint contingency}} \cdot \delta_{\text{strong}} + \left[ \mathbb{P}(S \cap \text{NINO} \mid E_t) \right]^c \cdot \delta_{\text{weak}}$$  
 
 This is what futures traders act on. Such firms would be fools to divulge their secrets (*S*). Neither do I.
 
