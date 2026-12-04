@@ -1,35 +1,37 @@
 ---
 title: "ENSO: El Niño, La Niña, The Southern Oscillation"
 description: "El Niño and La Niña are notoriously unpredictable, almost chaotic. Here we see the history graphically. I also discuss commodity price trading based on the data."
+date: 2026-12-03
 image: /assets/social-card-think.png
 ---
 
 # ENSO: El Niño, La Niña, The Southern Oscillation
 
-*Updated December 3, 2026 with data till end of October.*  
+*By Dr. Staffan Canback, Tellusant* | *2026-12-03*
+
+*Data till end of October.*  
 
 El Niño and La Niña are notoriously unpredictable, almost chaotic. Here we see the history graphically. I also discuss commodity price trading based on the data.
 
 ## Southern Oscillation Characteristics
 
-The Southern Oscillation is the shifting currents in the Pacific Ocean near South America. Depending on how it shifts you get a warm weather phenomenon called El Niño or a cold weather phenomenon called La Niña. It affects not only South America, but also North America and Africa, and sometimes beyond.
+The Southern Oscillation is the shifting currents in the Pacific Ocean near South America. Depending on how it shifts we get a warm weather phenomenon called El Niño or a cold weather phenomenon called La Niña. It affects not only South America, but also North America and Africa, and sometimes beyond.
 
 Agricultural yields and commodity prices are heavily influenced by the Southern Oscillation for many crops. In 2024, cocoa prices spiked because of a strong El Niño negatively impacting production in west Africa.
 
-Today's report by [The World Meteorological Organization (UN)](https://wmo.int/resources/publication-series/el-ninola-nina-updates/august-2026) considers the El Niño to be firmly established as of mid-August..
-
-I track the Southern Oscillation systematically because some of our clients have an intense interest in how it evolves. The graph below shows the trend since 2000. There is a sharp increase in water temperature since February 2026 from −0.21 to +1.80. The pattern is so far similar to what we saw in 2023.
+I track the Southern Oscillation systematically because some of our clients have an intense interest in how it evolves. The graph below shows the trend since 2000. There is a sharp increase in water temperature.
 
 <p align="center">
 <img  src="assets/images/enso/s.canback-tellusant-enso-recent-history.svg" width="700" alt="S.Canback, Tellusant: Southern oscillation">
 </p>
 
 [`See the full Southern Oscillation graph 1950– here.`](southern-oscillation-long-graph.md)  
+
 [`Find the underlying data for the "Oceanic Niño Index" here.`](https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt)  
 
 ## Predicting Commodities Prices
 
-What I do know is that once there are measurable signs of an El Niño (not only modelled signs) it is easy to predict commodity prices.
+Once there are measurable signs of an El Niño (not only modelled signs) it is possible to predict commodity prices.
 
 > Formally, with ENSO being El Nino Southern Oscillation, *E* being evidence of the event, and *δ*
 the historical price shock for the event:
