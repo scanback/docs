@@ -1,16 +1,14 @@
 ---
-title: "Are We Facing a Strong El Niño? The Southern Oscillation Conundrum"
-description: "El Niño and La Niña are notoriously unpredictable, almost chaotic. But a new report nevertheless predicts a strong El Niño starting this northern summer. What do I see?"
+title: "ENSO: El Niño, La Niña, The Southern Oscillation"
+description: "El Niño and La Niña are notoriously unpredictable, almost chaotic. Here we see the history graphically. I also discuss commodity price trading based on the data."
 image: /assets/social-card-think.png
 ---
 
-# Are We Facing a Strong El Niño? The Southern Oscillation Conundrum
+# ENSO: El Niño, La Niña, The Southern Oscillation
 
-*Updated September 3, 2026 with data till end of July.*  
+*Updated December 3, 2026 with data till end of October.*  
 
-*This is the last update until something material happens again. El Niño is in full swing so there is no point in repeating this fact for now.*
-
-El Niño and La Niña are notoriously unpredictable, almost chaotic. But a new report nevertheless predicts a strong El Niño starting this summer. What do I see?
+El Niño and La Niña are notoriously unpredictable, almost chaotic. Here we see the history graphically. I also discuss commodity price trading based on the data.
 
 ## Southern Oscillation Characteristics
 
