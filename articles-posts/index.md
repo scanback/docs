@@ -15,6 +15,9 @@ I have hundreds of LinkedIn and Medium articles and posts that are lost because 
 ---
 ## 1. Recent
 
+### [ENSO: El Niño, La Niña, The Southern Oscillation](southern-oscillation.md)  
+El Niño and La Niña are notoriously unpredictable, almost chaotic. Here we see the history graphically. I also discuss commodity price trading based on the data.  
+
 ### [How to Classify AI Work: The Cognitive Use-Stack Approach](ai-cognitive-use-stack.md)
 Tellusant operates at different cognitive levels with AI, from the mundane to the inventive. Here we classify the uses by cognition order rather than by task.
 
@@ -27,11 +30,8 @@ How have countries performed at the World Cup this century? A composite score by
 ### [How Much Can English Cities Afford Football? A New Measure Based on Local Consumer Income Distribution](english-football-affordability.md)  
 Football club payroll spending is well known. But how large is that spending relative to the middle class consumer income base of the cities that host the clubs? I doubt anyone knows — until now. 
 
-### [Are We Facing a Strong El Niño? The Southern Oscillation Conundrum](southern-oscillation.md)  
-El Niño and La Niña are notoriously unpredictable, almost chaotic. But a nevertheless new report predicts a strong El Niño starting this northern summer. What do I see?  
-
 ### [Semantic Analysis Workflow: The Fedora Example](fedora.md)
-How can a previously manual workflow be automated with AI and other components? I use our Fed Beige Book analysis as a case study to show the new automated workflow.
+How can a previously manual workflow be automated with AI and other components? I use our Fed Beige Book analysis as a case study to show the new automated workflow.  
 
 ### [The Nexus Organization: The 4th Wave of Corporate Structure](nexus-organization.md)
 Since the advent of the large corporation in the 1850s, companies have evolved their organizational structures to meet the requirements of higher competencies, globalization, diversification, and automation. This article discusses how this evolution happened, with a focus on the latest innovation, the nexus organization.  
