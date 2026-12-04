@@ -9,7 +9,7 @@ image: /assets/social-card-think.png
 
 *By Dr. Staffan Canback, Tellusant* | *2026-12-03*
 
-*Data till end of October.*  
+**Data till end of October**  
 
 El Niño and La Niña are notoriously unpredictable, almost chaotic. Here we see the history graphically. I also discuss commodity price trading based on the data.
 
@@ -58,7 +58,5 @@ This is what futures traders act on. Such firms would be fools to divulge their 
 
 Broadly, you can be sure that if you get a stock tip, commodity tip, or currency tip from someone, it is of no value. Anyone who has a true insight will keep it to themselves and get rich. Never act on recommendations of this kind. If they work it is random. 
 
-The key exception is if you get a tip from a friendly insider, but to act on this is illegal (not that this has stopped Trump and his sycophants).
-
----
+The key exception is if you get a tip from a friendly insider, but to act on this is illegal.
 
