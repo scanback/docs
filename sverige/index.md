@@ -10,8 +10,8 @@ Artiklar och annat avsedda för svenskar och finlandssvenskar.
 
 ## Nyare alster
 
-### [Analys av valresultatet 2026](sweden-election-results.md)
-Vilka var de sanna vinnarna och förlorarna i valet? Jag applicerar det aritmetisk-geometriska medelvärdet för att skapa en entydig rangordning. 🇸🇪
+### [Analys av det svenska valresultatet 2026](sweden-election-results.md)
+Vilka var de sanna vinnarna och förlorarna i valet? Jag applicerar Lagrange-Gauss metod för aritmetisk-geometriskt medelvärde för att skapa en entydig rangordning. 🇸🇪  
 
 ### [Omni (2026): *Analytiker: Svensk export inget att vara stolt över*](https://omni.se/analytiker-svensk-export-inget-att-vara-stolt-over/a/43XJv6)
 Den ljusa bilden av svensk export är överdriven. Det säger konsultfirman Tellusants grundare Staffan Canbäck. 🇸🇪  
