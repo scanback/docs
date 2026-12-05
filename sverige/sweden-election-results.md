@@ -18,7 +18,10 @@ Jag tvivlar på att partierna känner till eller förmår förstå metoden, men 
 
 (M hade troligtvis haft ett bättre resultat och L ett sämre om stödröster rensats ut.)  
 
-![Svenska valreultatet 2026](assets/sweden-election/s.canback-swedish-election-results-2026)
+![Svenska valreultatet 2026](assets/sweden-election/s.canback-swedish-election-results-2026.svg)
+<p align="center">
+<img  src="assets/images/sweden-election/s.canback-swedish-election-results-2026.svg" width="525" alt="S.Canback - Svenska valreultatet 2026">
+</p>
 
 Som vanligt är det mina analytiska grafer, inte texten, som är det viktiga.
 
