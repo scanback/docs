@@ -1,6 +1,6 @@
 ---
-title: "Analys av det svenska valresultatet"
-description: "Jag frågade mig hur det gick i valet. För att förstå detta behöver man tillämpa Lagrange-Gauss metod för medelvärdesberäkning. 🇸🇪"
+title: "Analys av det svenska valresultatet 2026"
+description: "Vilka var de sanna vinnarna och förlorarna i valet? Jag applicerar Lagrange-Gauss metod för aritmetisk-geometriskt medelvärde för att skapa en entydig rangordning. 🇸🇪" 
 date: 2026-12-01
 image: /assets/social-card-sverige.png
 ---
@@ -10,7 +10,7 @@ Under arbete
 
 *av dr Staffan Canbäck* <span>|</span> *2026-02-18*   
 
-Jag frågade mig hur det gick i valet. För att förstå detta behöver man tillämpa Lagrange-Gauss metod för medelvärdesberäkning.  
+Vilka var de sanna vinnarna och förlorarna i valet? Jag applicerar Lagrange-Gauss metod för aritmetisk-geometriskt medelvärde för att skapa en entydig rangordning.
 
 Den visar varför Vänsterpartiet som vinnare krävde ministerposter och varför sverigedemokraterna som stor förlorare fann det rimligt att ge upp ministerkravet.  
 
