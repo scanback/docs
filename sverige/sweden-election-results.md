@@ -4,8 +4,6 @@ description: "Vilka var de sanna vinnarna och förlorarna i valet? Jag applicera
 date: 2026-12-01
 image: /assets/social-card-sverige.png
 ---
-Under arbete
-
 # Analys av det svenska valresultatet  
 
 *av dr Staffan Canbäck* <span>|</span> *2026-02-18*   
@@ -14,7 +12,7 @@ Vilka var de sanna vinnarna och förlorarna i valet? Jag applicerar Lagrange-Gau
 
 Den visar varför Vänsterpartiet som vinnare krävde ministerposter och varför sverigedemokraterna som stor förlorare fann det rimligt att ge upp ministerkravet.  
 
-Jag tvivlar på att partierna känner till eller förmår förstå metoden, men de känner säkert på sig vad som syns i grafen.  
+Jag tvivlar på att partierna har vetskap om eller förmår förstå metoden, men de känner säkert på sig vad som syns i grafen.  
 
 (M hade troligtvis haft ett bättre och L ett sämre resultat om stödröster rensats ut.)  
 
