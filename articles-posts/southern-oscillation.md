@@ -15,11 +15,11 @@ El Niño and La Niña are notoriously unpredictable, almost chaotic. Here we see
 
 ## Southern Oscillation Characteristics
 
-The Southern Oscillation is the shifting currents in the Pacific Ocean near South America. Depending on how it shifts we get a warm weather phenomenon called El Niño or a cold weather phenomenon called La Niña. It affects not only South America, but also North America and Africa, and sometimes beyond.
+The Southern Oscillation is the shifting currents in the Pacific Ocean near South America. Depending on how it shifts we get a warm weather phenomenon called El Niño or a cold weather phenomenon called La Niña. It affects not only South America, but also North America and Africa, and sometimes beyond. On average, there is an El Niño every 4 years and a La Niña every 5 years.
 
-Agricultural yields and commodity prices are heavily influenced by the Southern Oscillation for many crops. In 2024, cocoa prices spiked because of a strong El Niño negatively impacting production in west Africa.
+Agricultural yields and commodity prices for many crops are heavily influenced by the Southern Oscillation. In 2024, cocoa prices spiked because of a strong El Niño negatively impacting production in west Africa.
 
-I track the Southern Oscillation systematically because some of our clients have an intense interest in how it evolves. The graph below shows the trend since 2000. There is a sharp increase in water temperature.
+I track the Southern Oscillation systematically because some of our clients have an intense interest in how it evolves. The graph below shows the trend since 2000.
 
 <p align="center">
 <img  src="assets/images/enso/s.canback-tellusant-enso-recent-history.svg" width="700" alt="S.Canback, Tellusant: Southern oscillation">
@@ -33,10 +33,10 @@ I track the Southern Oscillation systematically because some of our clients have
 
 Once there are measurable signs of an El Niño (not only modelled signs) it is possible to predict commodity prices.
 
-> Formally, with ENSO being El Nino Southern Oscillation, *E* being evidence of the event, and *δ*
+> Formally, with NINO being El Niño part of the Southern Oscillation, *E* being evidence of the event, and *δ*
 the historical price shock for the event:
 >
-> $$\Delta P_{t+h} = \mathbb{P}(\text{ENSO} \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{ENSO} \mid E_t)^c \cdot \delta_{\text{weak}}$$
+> $$\Delta P_{t+h} = \mathbb{P}(\text{NINO} \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{NINO} \mid E_t)^c \cdot \delta_{\text{weak}}$$
 
 This is surely known to commodities futures traders like John W. Henry & Company, just as I know it.
 
@@ -46,11 +46,11 @@ Having the price insight tradeable for a gain in a futures contract is a differe
 
 > Formally, with *S* being the secret, this takes the form: 
 >
-> $$\Delta P_{t+h} = \mathbb{P}(\text{ENSO} \cap S \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{ENSO} \cap S \mid E_t)^c \cdot \delta_{\text{weak}}$$  
+> $$\Delta P_{t+h} = \mathbb{P}(\text{INO} \cap S \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{NINO} \cap S \mid E_t)^c \cdot \delta_{\text{weak}}$$  
 >
-> or, if *S* is contingent on the ENSO event:</p>
+> or, if *S* is contingent on the NINO event:</p>
 > 
-> $$\Delta P_{t+h} = \underbrace{\left[ \mathbb{P}(S \mid \text{ENSO}) \cdot \mathbb{P}(\text{ENSO} \mid E_t) \right]}_{\text{Joint contingency}} \cdot \delta_{\text{strong}} + \left[ \mathbb{P}(S \cap \text{ENSO} \mid E_t) \right]^c \cdot \delta_{\text{weak}}$$  
+> $$\Delta P_{t+h} = \underbrace{\left[ \mathbb{P}(S \mid \text{NINO}) \cdot \mathbb{P}(\text{ENSO} \mid E_t) \right]}_{\text{Joint contingency}} \cdot \delta_{\text{strong}} + \left[ \mathbb{P}(S \cap \text{NINO} \mid E_t) \right]^c \cdot \delta_{\text{weak}}$$  
 
 This is what futures traders act on. Such firms would be fools to divulge their secrets (*S*). Neither do I.
 
