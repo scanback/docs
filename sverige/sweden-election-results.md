@@ -6,7 +6,7 @@ image: /assets/social-card-sverige.png
 ---
 # Analys av det svenska valresultatet  
 
-*av dr Staffan Canbäck* <span>|</span> *2026-02-18*   
+*av dr Staffan Canbäck* <span>|</span> *2026-12-01*   
 
 Vilka var de sanna vinnarna och förlorarna i valet? Jag applicerar Lagrange-Gauss metod för aritmetisk-geometriskt medelvärde för att skapa en entydig rangordning.
 
