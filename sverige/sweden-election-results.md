@@ -22,4 +22,4 @@ Jag tvivlar på att partierna har vetskap om eller förmår förstå metoden, me
 
 Som vanligt är det mina analytiska grafer, inte texten, som är det viktiga.  
 
-[Mer om aritmetisk-geometrisk medelvärdesberäkning finns här.](https://docs.tellusant.com/presentations/S.Canback-Tellusant-AGM-intro.pdf)  
+[Mer om aritmetisk-geometriskt medelvärde finns här.](https://docs.tellusant.com/presentations/S.Canback-Tellusant-AGM-intro.pdf)  
