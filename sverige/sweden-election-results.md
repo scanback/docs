@@ -16,13 +16,12 @@ Den visar varför Vänsterpartiet som vinnare krävde ministerposter och varför
 
 Jag tvivlar på att partierna känner till eller förmår förstå metoden, men de känner säkert på sig vad som syns i grafen.  
 
-(M hade troligtvis haft ett bättre resultat och L ett sämre om stödröster rensats ut.)  
+(M hade troligtvis haft ett bättre och L ett sämre resultat om stödröster rensats ut.)  
 
-![Svenska valreultatet 2026](assets/sweden-election/s.canback-swedish-election-results-2026.svg)
 <p align="center">
-<img  src="assets/images/sweden-election/s.canback-swedish-election-results-2026.svg" width="525" alt="S.Canback - Svenska valreultatet 2026">
+<img  src="assets/images/sweden-election/s.canback-swedish-election-results-2026.svg" width="600" alt="S.Canback - Svenska valresultatet 2026">
 </p>
 
-Som vanligt är det mina analytiska grafer, inte texten, som är det viktiga.
+Som vanligt är det mina analytiska grafer, inte texten, som är det viktiga.  
 
-Mer om aritmetisk-geometrisk medelvärdesberäkning finns här.
+[Mer om aritmetisk-geometrisk medelvärdesberäkning finns här.](https://docs.tellusant.com/presentations/S.Canback-Tellusant-AGM-intro.pdf)  
