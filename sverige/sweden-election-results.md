@@ -1,11 +1,10 @@
-Under arbete
-
 ---
 title: "Analys av det svenska valresultatet"
 description: "Jag frågade mig hur det gick i valet. För att förstå detta behöver man tillämpa Lagrange-Gauss metod för medelvärdesberäkning. 🇸🇪"
 date: 2026-12-01
 image: /assets/social-card-sverige.png
 ---
+Under arbete
 
 # Analys av det svenska valresultatet  
 
