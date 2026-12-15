@@ -12,7 +12,7 @@ Vilka var de sanna vinnarna och förlorarna i valet? Jag applicerar Lagrange-Gau
 
 Den visar varför Vänsterpartiet som vinnare krävde ministerposter och varför Sverigedemokraterna som stora förlorare fann det rimligt att ge upp ministerkravet.  
 
-Jag tvivlar på att partierna har vetskap om eller förmår förstå metoden, men de känner säkert på sig vad som syns i grafen.*  
+Jag tvivlar på att partierna har vetskap om eller förmår förstå metoden, men de känner säkert på sig vad som syns i grafen.<sup>1</sup>
 
 <p align="center">
 <img  src="assets/images/sweden-election/s.canback-swedish-election-results-2026.svg" width="600" alt="S.Canback - Svenska valresultatet 2026">
@@ -28,4 +28,4 @@ Detaljer bakom grafen:
 <img  src="assets/images/sweden-election/vote-details.svg" width="600" alt="S.Canback - Röstdetaljer">
 </p>
 
-* M hade troligtvis haft ett bättre och L ett sämre resultat om stödröster rensats ut.
+<sup>1</sup> M hade troligtvis haft ett bättre och L ett sämre resultat om stödröster rensats ut.
