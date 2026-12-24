@@ -11,7 +11,7 @@ image: /assets/social-card-think.png
 It draws on my 40 years of management consulting experience, work on the ground in more than 90 countries, and a strong educational and academic research foundation.
 
 ## [Articles and Posts](articles-posts/index.md)  
-I have hundreds of LinkedIn and Medium articles and posts that are lost because of the ephemeral character of social media. I gradually save them for posterity here. This page will be built out during 2026.  
+I have hundreds of LinkedIn and Medium articles and posts that are lost because of the ephemeral character of social media. I gradually save them for posterity here.
 
 ## [Academic Papers et Plus](papers/index.md)
 Find my academic papers and doctoral dissertation. They cover diseconomies of scale / bureaucratic limits of firm size, the theory of why management consultants exist, global market analysis method, new perspectives on what strategy is, and more.
