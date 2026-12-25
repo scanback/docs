@@ -1,6 +1,6 @@
 # Website of Staffan Canback
-I decided to make my website as basic as possible using markdown language on static web pages. The purpose is to share my thoughts without any graphic embellishments.  
+[CANBACK think](https://tellusant.net/docs/) presents independent research and perspectives on economics, management, strategy, and quantitative analysis by Dr. Staffan Canback.  
 
-This setup has the advantage of being easily crawled and indexed by search engines and soon by AI bots (which currently do not have their own search capabilities, but will soon).  
+It draws on my 40 years of management consulting experience, work on the ground in more than 90 countries, and a strong educational and academic research foundation.  I thus have an immense repository of materials that are shared on the website.  
 
-I have published papers, articles, posts and other for 40 years. I thus have an immense repository of materials that over time will be shared on the website.  
+I decided to make my website as basic as possible using markdown language on static web pages. The purpose is to share my thoughts without design embellishments.   
