@@ -1,7 +1,8 @@
 ---
 title: "Economic Performance of World's Six Largest Economies"
 description: "Our PoluSim solution has expanded majorly since the launch in 2022. Learn more in this post."
-image: /assets/soca/social-card-think.png
+date: 2027-01-02
+image: /assets/soca/social-card-six-ridges.png
 ---
 # Economic Performance of World's Six Largest Economies
 njhjhj
