@@ -14,9 +14,11 @@ I show China, US, EU, India, Japan and UK GDP performance cleansed of demographi
 
 What you see is a so-called ridge plot with kernel density estimators spanning 1970-2027. This shows the distribution of economic outcomes 1970-2027, with 2026 and 2026 highlighted.
 
+<div style="width: 90vw; max-width: 1400px; position: relative; left: 50%; right: 50%; margin-left: -45vw; margin-right: -45vw;">
 <p align="center">
 <img  src="assets/images/s.canback-six-economies-ridges.svg" width="600" alt="Economic Performance of World's Six Largest Economies">  
 </p>
+</div>
 
 A few observations
 
@@ -25,4 +27,4 @@ A few observations
 - India is accelerating its economic performance, as is well known.  
 - Japan and the UK have the worst economic performance over the 57 years, and 2026 and 2027 is further below par especially for the UK.  
 
-In the same 57 years, the demographic contribution to global GDP growth has fallen from 1.6% p.a. to 0.3% p.a. Economic contribution to global GDP growth is almost perfectly stable on average (but with large variations year to year. [More on global economic growth is found in this post I wrote recently](https://docs.tellusant.com/articles-posts/global-economic-growth.html)
+In the same 57 years, the demographic contribution to global GDP growth has fallen from 1.6% p.a. to 0.3% p.a. Economic contribution to global GDP growth is almost perfectly stable on average (but with large variations year to year. [More on global economic growth is found in this post I created recently](https://docs.tellusant.com/articles-posts/global-economic-growth.html)
