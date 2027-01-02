@@ -6,8 +6,11 @@ image: /assets/soca/social-card-six-ridges.png
 ---
 # Economic Performance of the World's Six Largest Economies
 
-*By Staffan Canback* | *2027-01-02]*
-I show China, US, EU, India, Japan and UK GDP performance cleansed of demographic contributions to capture true economic performance 1970-2027, with 2026 and 2027 indicated.
+*By Staffan Canback* | *2027-01-02]*  
+
+The first step in developing a corporate or business unit strategy is to understand the environment you operate in. This includes macr0economics, demographics, technology, legal frameworks and more. Here I illustrate the macro-economics.
+
+I show China, US, EU, India, Japan and UK GDP performance cleansed of demographic contributions to capture true economic performance 1970-2027, with 2026 and 2027 indicated.  
 
 What you see is a so-called ridge plot with kernel density estimators spanning 1970-2027. This shows the distribution of economic outcomes 1970-2027, with 2026 and 2026 highlighted.
 
