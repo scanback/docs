@@ -1,10 +1,10 @@
 ---
-title: "Economic Performance of World's Six Largest Economies"
+title: "Economic Performance of the World's Six Largest Economies"
 description: "I show China, US, EU, India, Japan and UK GDP performance cleansed of demographic contributions to capture true economic performnance."
 date: 2027-01-02
 image: /assets/soca/social-card-six-ridges.png
 ---
-# Economic Performance of World's Six Largest Economies
+# Economic Performance of the World's Six Largest Economies
 I show China, US, EU, India, Japan and UK GDP performance cleansed of demographic contributions to capture true economic performance.
 
 What you see is a so-called ridge plot with kernel density estimators spanning 1970-2027. This shows the distribution of economic outcomes 1970-2027, with 2026 and 2026 highlighted.
