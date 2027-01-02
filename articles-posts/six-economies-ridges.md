@@ -15,7 +15,7 @@ What you see is a so-called ridge plot with kernel density estimators spanning 1
 
 A few observations
 
-- The United States and the European Union have alost identical economic growth rates. The differences we read about is due to demographic factors, not economic.  
+- The United States and the European Union have almost identical economic growth rates. The differences we read about is due to demographic factors, not economic. A lot of yo-yo's cannot believe this, but do the numbers yourselves and you will be convinced. (I have also reported on this number cleansed of capital contribution and the conclusion remains the same.)
 -  China is unsurprisngly below historical economic growth rates.  
 - India is accelerating its economic performance, as is well known.  
 - Japan and the UK have the worst economic performance over the 57 years, and 2026 and 2027 is further below par especially for the UK.  
