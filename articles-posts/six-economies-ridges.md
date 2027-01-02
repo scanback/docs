@@ -16,7 +16,7 @@ What you see is a so-called ridge plot with kernel density estimators spanning 1
 
 <div style="width: 90vw; max-width: 1400px; position: relative; left: 50%; right: 50%; margin-left: -45vw; margin-right: -45vw;">
 <p align="center">
-<img  src="assets/images/s.canback-six-economies-ridges.svg" width="600" alt="Economic Performance of World's Six Largest Economies">  
+<img  src="assets/images/s.canback-six-economies-ridges.svg" width="900" alt="Economic Performance of World's Six Largest Economies">  
 </p>
 </div>
 
