@@ -15,6 +15,9 @@ I have hundreds of LinkedIn and Medium articles and posts that are lost because 
 ---
 ## 1. Recent
 
+### [Economic Performance of the World's Six Largest Economies](six-economies-ridges.md)
+I show China, US, EU, India, Japan and UK GDP performance cleansed of demographic contributions to capture true economic performance 1970-2027, with 2026 and 2027 indicated.
+
 ### [ENSO: El Niño, La Niña, The Southern Oscillation](southern-oscillation.md)  
 El Niño and La Niña are notoriously unpredictable, almost chaotic. Here we see the history graphically. I also discuss commodity price trading based on the data.  
 
